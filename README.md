@@ -22,7 +22,7 @@ Step by step, I’m working toward that vision with resilience, perseverance, an
 - 🔧 Systems technician ( desktops, laptops, maintenance, servers, helpdesk, linux )
 
 
-## Tech stack
+## 🧱 Tech stack
 
 ### Tools:
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)

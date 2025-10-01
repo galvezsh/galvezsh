@@ -46,7 +46,6 @@ Step by step, I’m working toward that vision with resilience, perseverance, an
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=gnubash&logoColor=white)
 ![Shell Script](https://img.shields.io/badge/Shell_Script-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 
-
 ### Mobile:
 ![Kotlin Multiplatform](https://img.shields.io/badge/Kotlin%20Multiplatform-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Compose Multiplatform](https://img.shields.io/badge/Compose%20Multiplatform-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
@@ -62,6 +61,13 @@ Step by step, I’m working toward that vision with resilience, perseverance, an
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+
+### IA tools:
+![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=python&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-FF8800?style=for-the-badge&logo=python&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-6CC644?style=for-the-badge&logo=python&logoColor=white)
+![Notebook LM](https://img.shields.io/badge/Notebook%20LM-8B5CF6?style=for-the-badge&logo=python&logoColor=white)
+![Firebase Studio](https://img.shields.io/badge/Firebase%20Studio-FFCA28?style=for-the-badge&logo=python&logoColor=black)
 
 
 ## 💪 My best proyects

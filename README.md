@@ -2,9 +2,9 @@
   <h1 align="center">Hello, im <strong>Alberto Gálvez</strong> 👋</h1>
 </div>
 
-[![YouTube Channel Subscribers](https://img.shields.io/youtube/channel/subscribers/UCrrksc_-1PSW4Sj7SUqdiZA?style=social)](https://youtube.com/@galvezsh?sub_confirmation=1)
+[![YouTube Channel Subscribers](https://img.shields.io/youtube/channel/subscribers/UCRSNzvzMrSifrSq4SgFORPw?style=social)](https://youtube.com/@agalvezsh?sub_confirmation=1)
 [![GitHub followers](https://img.shields.io/github/followers/galvezsh?style=social)](https://github.com/galvezsh)
-![Twitch Status](https://img.shields.io/twitch/status/SyronR)
+![Twitch Status](https://img.shields.io/twitch/status/galvezsh)
 
 
 ## 🤔 About me

@@ -63,11 +63,10 @@ Step by step, I’m working toward that vision with resilience, perseverance, an
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
 
 ### IA tools:
+![Claude Code CLI](https://img.shields.io/badge/Claude%20Code%20CLI-FF8800?style=for-the-badge&logo=python&logoColor=white)
 ![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=python&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-FF8800?style=for-the-badge&logo=python&logoColor=white)
 ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-6CC644?style=for-the-badge&logo=python&logoColor=white)
-![Notebook LM](https://img.shields.io/badge/Notebook%20LM-8B5CF6?style=for-the-badge&logo=python&logoColor=white)
-![Firebase Studio](https://img.shields.io/badge/Firebase%20Studio-FFCA28?style=for-the-badge&logo=python&logoColor=black)
+![Google Stitch](https://img.shields.io/badge/Google%20Stitch-8B5CF6?style=for-the-badge&logo=python&logoColor=white)
 
 
 ## 💪 My best proyects

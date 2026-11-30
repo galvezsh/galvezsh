@@ -8,7 +8,7 @@
 
   <br><br>
 
-  [![YouTube Channel Subscribers](https://img.shields.io/youtube/channel/subscribers/UCRSNzvzMrSifrSq4SgFORPw?style=social)](https://youtube.com/@agalvezsh?sub_confirmation=1)
+  [![YouTube](https://img.shields.io/badge/YouTube-%40agalvezsh-FF0000?style=social&logo=youtube)](https://youtube.com/@agalvezsh?sub_confirmation=1)
   [![GitHub followers](https://img.shields.io/github/followers/galvezsh?style=social)](https://github.com/galvezsh)
   ![Twitch Status](https://img.shields.io/twitch/status/galvezsh)
 </div>
@@ -83,6 +83,6 @@ Everything I do, with filters by category and technology, is on my portfolio:
 ## 📊 GitHub Analytics
 
 <div>
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=galvezsh&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" style="height: 180px; display: inline-block;" />
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=galvezsh&layout=compact&langs_count=8&theme=tokyonight" style="height: 180px; display: inline-block;" />
+  <img src="https://github-readme-stats.vercel.app/api?username=galvezsh&show_icons=true&theme=tokyonight&include_all_commits=true" style="height: 180px; display: inline-block;" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=galvezsh&layout=compact&langs_count=8&theme=tokyonight" style="height: 180px; display: inline-block;" />
 </div>

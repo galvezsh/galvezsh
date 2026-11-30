@@ -1,79 +1,83 @@
 <div align="center">
-  <h1 align="center">Hello, im <strong>Alberto Gálvez</strong> 👋</h1>
-</div>
+  <h1>Hi, I'm <strong>Alberto Gálvez</strong> 👋</h1>
+  <p><strong>Multiplatform developer · Android · Kotlin Multiplatform · Spring Boot</strong><br>Seville, Spain</p>
 
-[![YouTube Channel Subscribers](https://img.shields.io/youtube/channel/subscribers/UCRSNzvzMrSifrSq4SgFORPw?style=social)](https://youtube.com/@agalvezsh?sub_confirmation=1)
-[![GitHub followers](https://img.shields.io/github/followers/galvezsh?style=social)](https://github.com/galvezsh)
-![Twitch Status](https://img.shields.io/twitch/status/galvezsh)
+  <a href="https://galvezsh.github.io"><img src="https://img.shields.io/badge/Portfolio-Digital%20Void-7878C8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/alberto-galvez-gandullo/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:agalvezsh@gmail.com"><img src="https://img.shields.io/badge/Email-agalvezsh%40gmail.com-D5D5A0?style=for-the-badge&logo=gmail&logoColor=black" alt="Email"></a>
+
+  <br><br>
+
+  [![YouTube Channel Subscribers](https://img.shields.io/youtube/channel/subscribers/UCRSNzvzMrSifrSq4SgFORPw?style=social)](https://youtube.com/@agalvezsh?sub_confirmation=1)
+  [![GitHub followers](https://img.shields.io/github/followers/galvezsh?style=social)](https://github.com/galvezsh)
+  ![Twitch Status](https://img.shields.io/twitch/status/galvezsh)
+</div>
 
 
 ## 🤔 About me
 
-I’m a software developer passionate about what I do. Over the years, I’ve gained experience across multiple programming languages, environments, and roles — from working as a systems technician, to backend and frontend development, and now focusing on mobile software.
+I'm a software developer with **more than five years** building software, currently working as a
+**multiplatform software developer at NTT DATA** (Java backends with Spring Boot, Quarkus and gRPC).
+I specialise in **mobile apps** (Android and Kotlin Multiplatform) and **REST API backends**, and I
+come from the systems side: I started as a systems technician, studied cybersecurity and still build
+and run my own home server.
 
-My goal is to build solutions for problems that don’t yet have one, creating tools that are simple, efficient, and user-friendly. I believe technology should make life easier, not more complicated.
+My goal is to build solutions for problems that don't have one yet: tools that are **simple,
+efficient and easy to use**. In my free time I turn that into projects, almost all of them here on
+GitHub, and I document them so that anyone can follow them, even without a technical background.
 
-Step by step, I’m working toward that vision with resilience, perseverance, and a constant drive to learn and improve.
+Everything I do, with filters by category and technology, is on my portfolio:
+**[galvezsh.github.io](https://galvezsh.github.io)**.
 
-## 📚 My skills
 
-- 🌐 Cybersecurity specialist ( Malware analysis, network reinforcement, incident control, security awareness )
-- 💻 Full-stack developer ( Frontend, Backend and Mobile using cross-platform tools )
-- 🔧 Systems technician ( desktops, laptops, maintenance, servers, helpdesk, linux )
+## 🚀 Featured projects
+
+| Project | What it is | Built with |
+|---|---|---|
+| 🌳 **[Kinobu](https://github.com/galvezsh/Kinobu)** | The agentic Ubuntu desktop: one script turns a fresh Ubuntu into a computer ready to work with AI, with agents truly built into the system, a voice assistant and eight themes. *In development.* | Bash, Python, GNOME, Claude Code |
+| 🗄️ **[OMVE](https://github.com/galvezsh/OMVE)** | Turns a clean OpenMediaVault install into a complete, hardened home server (NAS, Docker and virtual machines on ZFS) from a single profile file, with its own monitoring panel, SpyTower. | Bash, Python, PHP, ZFS, Docker, KVM |
+| 🌌 **[Digital Void](https://github.com/galvezsh/galvezsh.github.io)** | My portfolio: a handmade engine with no frameworks and no dependencies, multilingual, built from components, with live GitHub data. | HTML, CSS, JavaScript |
+
+### Also on the portfolio
+
+- 🖥️ **[Home server guide](https://galvezsh.github.io/projects/?id=homelab)**: a step-by-step guide to building a powerful, affordable home server, written for people who know nothing about hardware.
+- 📱 **[Rick and Morty DB](https://github.com/galvezsh/RickAndMortyDB)**: a demo Android app, my testing ground for Jetpack Compose, MVVM + Clean Architecture, Hilt, Retrofit and Paging 3.
+- 🔔 **[Notifier](https://github.com/galvezsh/Notifier)**: a demo REST API in Java with hexagonal architecture and DDD on Jakarta EE, MicroProfile and OpenLiberty, built as a challenge.
 
 
 ## 🧱 Tech stack
 
-### Tools:
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Visual Studio Code](https://img.shields.io/badge/VS%20Code-0078d7?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
-![PyCharm](https://img.shields.io/badge/PyCharm-21D789?style=for-the-badge&logo=pycharm&logoColor=white)
-![PhpStorm](https://img.shields.io/badge/PhpStorm-8921D8?style=for-the-badge&logo=phpstorm&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-### Languages:
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white)
+### Languages and frameworks
+![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![PLSQL](https://img.shields.io/badge/PL%2FSQL-F80000?style=for-the-badge&logo=postgresql&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=gnubash&logoColor=white)
-![Shell Script](https://img.shields.io/badge/Shell_Script-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-
-### Mobile:
 ![Kotlin Multiplatform](https://img.shields.io/badge/Kotlin%20Multiplatform-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Compose Multiplatform](https://img.shields.io/badge/Compose%20Multiplatform-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
-![Dagger Hilt](https://img.shields.io/badge/Dagger%20Hilt-FF6F00?style=for-the-badge&logo=android&logoColor=white)
-![Koin](https://img.shields.io/badge/Koin-3AA76D?style=for-the-badge&logo=android&logoColor=white)
-![Room](https://img.shields.io/badge/Room-1976D2?style=for-the-badge&logo=android&logoColor=white)
-
-### Frameworks:
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![CakePHP](https://img.shields.io/badge/CakePHP-D33C43?style=for-the-badge&logo=cakephp&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 
-### IA tools:
-![Claude Code CLI](https://img.shields.io/badge/Claude%20Code%20CLI-FF8800?style=for-the-badge&logo=python&logoColor=white)
-![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=python&logoColor=white)
-![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-6CC644?style=for-the-badge&logo=python&logoColor=white)
-![Google Stitch](https://img.shields.io/badge/Google%20Stitch-8B5CF6?style=for-the-badge&logo=python&logoColor=white)
+### Databases and tools
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+### AI tools
+![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
 
 
-## 💪 My best proyects
+## 🛡️ Beyond code
 
-- 💾 RickAndMortyDB ( Rick and Morty database using Kotlin, Compose, MVVM + Clean, Dagger Hilt, Retrofit, and Paging )
-- 🌐 DigitalVoid ( My personal website built only with HTML, CSS and JS, with minor improvements like multi-language support and recycling of components based entirely on JS )
-- 📋 Pizarra ( Basic KANBAN board stored in the cloud, XML and Firestore )
+- 🔧 **Computer hardware**: building and maintaining PCs and servers, operating systems and network design.
+- 🌐 **Cybersecurity**: SIEM analysis (Elastic Stack, Wazuh, Suricata), ethical hacking, system hardening and forensic analysis. I can also give security awareness talks.
 
 
 ## 📊 GitHub Analytics
@@ -82,4 +86,3 @@ Step by step, I’m working toward that vision with resilience, perseverance, an
   <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=galvezsh&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" style="height: 180px; display: inline-block;" />
   <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=galvezsh&layout=compact&langs_count=8&theme=tokyonight" style="height: 180px; display: inline-block;" />
 </div>
-
